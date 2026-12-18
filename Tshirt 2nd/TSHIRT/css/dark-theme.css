@@ -1,0 +1,501 @@
+/*
+    Enhanced Black Theme for Xuper Shopping HTML Template
+    A true black theme with high contrast white text
+*/
+
+/* Base Elements - True Black Background */
+body {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff;
+  background-color: transparent !important; /* Remove white boxes around headings */
+}
+
+h1:before, h2:before, h3:before, h4:before, h5:before, h6:before,
+.ps-section .ps-section__title:before {
+  background-color: #fcf9f9 !important; /* Change background highlight color */
+}
+
+p, span, li, td, th, label, input, textarea, select, option {
+  color: #ffffff !important;
+}
+
+a {
+  color: #ffa927;
+}
+
+a:hover {
+  color: #ffb74d;
+}
+
+/* Remove ALL white backgrounds */
+*, *:before, *:after {
+  box-shadow: none !important;
+}
+
+.ps-section, .ps-widget, .ps-product__content, .ps-post__content,
+.ps-checkout__block, .ps-cart__table, .ps-review .ps-review__content,
+.ps-comment__content, .ps-form--contact .form-group .form-control,
+.ps-form--widget-search input, .ps-form--post-comment .form-control,
+.ps-hero, .ps-banner, .ps-subscribe, .ps-footer, .ps-footer__content,
+.ps-section--partner, .ps-section--offer-1, .ps-footer, .ps-footer__content,
+.ps-widget--sidebar, .ps-block--contact, .ps-product--detail .ps-product__info,
+.ps-product--detail .ps-product__content, .ps-post--detail, .ps-post--detail .ps-post__content,
+.ps-post--detail .ps-post__header, .ps-post--grid .ps-post__content,
+.ps-post--list .ps-post__content, .ps-table--compare, .ps-form--search input,
+.ps-form--widget-search input, .ps-form--contact .form-group .form-control,
+.ps-form--post-comment .form-control, .ps-hero, .ps-banner, .ps-subscribe,
+.ps-header__services, .ps-navigation, .ps-header__top, .ps-product--fashion .ps-product__content,
+.ps-product--detail, .ps-product--detail .ps-product__thumbnail, .ps-product--detail .ps-product__info,
+.ps-product--detail .ps-product__content, .ps-product--detail .ps-product__block,
+.ps-product--detail .ps-product__review, .ps-product--detail .ps-product__tags,
+.ps-product--detail .ps-product__sharing, .ps-product--detail .tab-pane,
+.ps-post--detail .ps-post__thumbnail, .ps-post--detail .ps-post__content,
+.ps-post--detail .ps-post__footer, .ps-post--detail .ps-post__actions,
+.ps-post--grid, .ps-post--list, .ps-post--sidebar, .ps-widget--sidebar,
+.ps-filter__content, .ps-filter__column, .ps-checkout__order, .ps-checkout__block,
+.ps-cart__listing, .ps-cart__content, .ps-cart__total, .ps-cart__footer,
+.ps-table, .ps-table--compare, .ps-table--whishlist, .ps-modal__content,
+.ps-dropdown .dropdown-menu, .ps-search, .ps-search__content, .ps-form--search,
+.ps-form--widget-search, .ps-form--post-comment, .ps-form--contact,
+.ps-subscribe, .ps-subscribe__content, .ps-footer, .ps-footer__content,
+.ps-footer__copyright, .ps-payment-method, .ps-shipping, .ps-cart-listing,
+.ps-cart-listing .ps-cart__table, .ps-cart-listing .ps-cart__actions,
+.ps-cart-listing .ps-cart__promotion, .ps-cart-listing .ps-cart__total,
+.header, .navigation, .header__top, .header--sidebar, .header--2 .header__top,
+.header--3 .header__top, .header--left, .ps-header__services, .navigation--sticky,
+.navigation--sticky .navigation, .navigation--sticky.pin, .navigation--sticky.unpin,
+.menu--sidebar, .ps-banner--owl, .ps-banner--owl .ps-banner__content,
+.ps-banner--2, .ps-banner--jewelry, .ps-hero, .ps-section--offer-3,
+.ps-section--special-product, .ps-home-slider, .ps-blog, .ps-fashion3--banner,
+.ps-fashion3--banner .left, .ps-fashion3--banner .right, .ps-fashion3--banner .ps-list--banner,
+.ps-fashion3--banner .ps-list--banner li, .ps-fashion3--banner .ps-list--banner li a,
+.ps-slider--center, .ps-slider--services, .ps-slider--fashion3, .ps-loading:before,
+.ps-loading:after, .ps-loading.loaded:before, .ps-loading.loaded:after,
+.ps-masonry-wrapper, .ps-masonry-wrapper .grid-item, .ps-masonry-wrapper .grid-sizer,
+.ps-masonry-wrapper .grid-item .grid-item__inner, .ps-masonry-wrapper .grid-item .grid-item__content-wrapper,
+.ps-countdown, .ps-countdown--fashion, .ps-countdown--fashion li, .ps-countdown--fashion li:not(.divider),
+.ps-countdown--fashion li.divider, .ps-countdown--fashion li span, .ps-countdown--fashion li p,
+.ps-site-info, .ps-site-info .ps-logo, .ps-site-info p, .ps-site-info .ps-site-info__contact h4,
+.ps-site-info .ps-social, .ps-footer, .ps-footer .ps-footer__content, .ps-footer .ps-footer__copyright,
+.ps-footer .ps-footer__copyright p, .ps-footer .ps-footer__copyright p span, .ps-footer .ps-footer__copyright p a,
+.ps-footer .ps-footer__payment-methods, .ps-footer .ps-footer__payment-methods a {
+  background-color: #000000 !important;
+}
+
+/* Fix for sticky navigation */
+.navigation--sticky, .navigation--sticky.pin, .navigation--sticky.unpin {
+  background-color: #000000 !important;
+  border-color: #333333 !important;
+}
+
+.navigation--sticky .navigation {
+  background-color: #000000 !important;
+}
+
+.navigation--sticky .ps-form--search input {
+  background-color: #1a1a1a !important;
+  border-color: #333333 !important;
+}
+
+/* Header */
+.header, .navigation, .header__top, .header--sidebar, .header--2 .header__top,
+.header--3 .header__top, .header--left, .ps-header__services {
+  background-color: #000000 !important;
+  border-color: #333333 !important;
+}
+
+.header__actions > a, .header__actions .ps-dropdown > a {
+  color: #ffffff !important;
+  border-color: #333333 !important;
+}
+
+.header__actions > a:hover, .header__actions .ps-dropdown > a:hover {
+  background-color: #333333 !important;
+  color: #ffa927 !important;
+}
+
+
+
+/* Navigation */
+.menu > li > a {
+  color: #ffffff !important;
+}
+
+.menu > li > a:before {
+  background-color: #ffa927 !important;
+}
+
+.sub-menu {
+  background-color: #0a0a0a !important;
+  border-color: #333333 !important;
+}
+
+.sub-menu > li > a {
+  color: #ffffff !important;
+  background-color: #0a0a0a !important;
+  border-color: #333333 !important;
+}
+
+.sub-menu > li > a:hover {
+  color: #ffa927 !important;
+  background-color: #1a1a1a !important;
+}
+
+.mega-menu {
+  background-color: #0a0a0a !important;
+  border-color: #333333 !important;
+}
+
+.mega-menu .mega-column {
+  border-color: #333333 !important;
+}
+
+.mega-menu .mega-heading {
+  color: #ffffff !important;
+}
+
+.mega-menu .mega-item a {
+  color: #ffffff !important;
+}
+
+.mega-menu .mega-item a:hover {
+  color: #ffa927 !important;
+}
+
+/* Forms */
+.form-control, input, textarea, select, button {
+  background-color: #1a1a1a !important;
+  border-color: #333333 !important;
+  color: #ffffff !important;
+}
+
+.form-control:focus, input:focus, textarea:focus, select:focus {
+  border-color: #ffa927 !important;
+  background-color: #1a1a1a !important;
+}
+
+.ps-checkbox label:before {
+  border-color: #444444 !important;
+  background-color: #1a1a1a !important;
+}
+
+.ps-radio label:before {
+  border-color: #444444 !important;
+  background-color: #1a1a1a !important;
+}
+
+/* Buttons */
+.ps-btn, button.ps-btn {
+  background-color: #ffa927 !important;
+  color: #000000 !important;
+}
+
+.ps-btn:hover, button.ps-btn:hover {
+  background-color: #ffb74d !important;
+}
+
+.ps-btn--outline, button.ps-btn--outline {
+  background-color: transparent !important;
+  border-color: #ffa927 !important;
+  color: #ffa927 !important;
+}
+
+.ps-btn--outline:hover, button.ps-btn--outline:hover {
+  background-color: #ffa927 !important;
+  color: #000000 !important;
+}
+
+/* Products */
+.ps-product--fashion .ps-product__content,
+.ps-product--yewelry .ps-product__content {
+  background-color: #0a0a0a !important;
+}
+
+.ps-product--fashion .ps-product__title,
+.ps-product--yewelry .ps-product__title {
+  color: #ffffff !important;
+}
+
+.ps-product--fashion .ps-product__price,
+.ps-product--yewelry .ps-product__price {
+  color: #ffffff !important;
+}
+
+.ps-product--fashion .ps-product__price del,
+.ps-product--yewelry .ps-product__price del {
+  color: #999999 !important;
+}
+
+.ps-product--fashion .ps-product__actions li a,
+.ps-product--fashion .ps-product__cart {
+  background-color: #333333 !important;
+}
+
+.ps-product--fashion .ps-product__actions li a:hover,
+.ps-product--fashion .ps-product__cart:hover {
+  background-color: #ffa927 !important;
+}
+
+.ps-product--fashion .ps-product__actions li a i,
+.ps-product--fashion .ps-product__cart i {
+  color: #ffffff !important;
+}
+
+.ps-product--fashion .ps-product__actions li a:hover i,
+.ps-product--fashion .ps-product__cart:hover i {
+  color: #000000 !important;
+}
+
+.ps-product--detail .ps-product__price {
+  color: #ffffff !important;
+}
+
+.ps-product--detail .ps-product__price del {
+  color: #999999 !important;
+}
+
+.ps-product--detail .ps-product__block > h4 {
+  color: #ffffff !important;
+  border-color: #333333 !important;
+}
+
+/* Cart */
+.ps-cart__toggle {
+  background-color: #333333 !important;
+}
+
+.ps-cart__listing {
+  background-color: #0a0a0a !important;
+}
+
+.ps-cart-item {
+  border-color: #333333 !important;
+}
+
+.ps-cart-item__title {
+  color: #ffffff !important;
+}
+
+.ps-cart-item__content p {
+  color: #cccccc !important;
+}
+
+.ps-cart__total {
+  border-color: #333333 !important;
+}
+
+.ps-cart__total p {
+  color: #ffffff !important;
+}
+
+/* Tables */
+.ps-table thead > tr > th {
+  color: #ffffff !important;
+  border-color: #333333 !important;
+}
+
+.ps-table tbody > tr > td {
+  border-color: #333333 !important;
+  color: #ffffff !important;
+}
+
+.ps-table--compare {
+  border-color: #333333 !important;
+}
+
+.ps-table--compare tbody > tr > td {
+  border-color: #333333 !important;
+  color: #ffffff !important;
+}
+
+.ps-table--compare tbody > tr > td:first-child {
+  background-color: #1a1a1a !important;
+}
+
+/* Blog Posts */
+.ps-post--grid .ps-post__content,
+.ps-post--list .ps-post__content,
+.ps-post--detail {
+  background-color: #0a0a0a !important;
+}
+
+.ps-post--grid .ps-post__title,
+.ps-post--list .ps-post__title {
+  color: #ffffff !important;
+}
+
+.ps-post--grid .ps-post__meta,
+.ps-post--list .ps-post__meta {
+  color: #cccccc !important;
+}
+
+.ps-post--detail .ps-post__footer {
+  border-color: #333333 !important;
+}
+
+/* Widgets */
+.ps-widget--sidebar {
+  border-color: #333333 !important;
+}
+
+.ps-widget--sidebar .ps-widget__header h3 {
+  color: #ffffff !important;
+}
+
+.ps-widget--sidebar .ps-table--size tbody > tr > td {
+  border-color: #333333 !important;
+  color: #ffffff !important;
+}
+
+/* Footer */
+.ps-footer {
+  background-color: #000000 !important;
+}
+
+.ps-footer .ps-footer__copyright {
+  background-color: #0a0a0a !important;
+}
+
+.ps-footer .ps-footer__copyright p {
+  color: #cccccc !important;
+}
+
+.ps-footer .ps-footer__copyright p span {
+  color: #ffffff !important;
+}
+
+/* Misc UI Elements */
+.ps-pagination .pagination li > a {
+  color: #ffffff !important;
+}
+
+.ps-pagination .pagination li > a:before {
+  background-color: #333333 !important;
+}
+
+.ps-pagination .pagination li > a:after {
+  background-color: #ffa927 !important;
+}
+
+.ps-breadcrumb .breadcrumb li {
+  color: #ffa927 !important;
+}
+
+.ps-breadcrumb .breadcrumb a {
+  color: #cccccc !important;
+}
+
+.ps-filter__content {
+  background-color: #0a0a0a !important;
+}
+
+.ps-filter__column > h3 {
+  color: #ffffff !important;
+}
+
+.ps-filter__column > h3:before {
+  background-color: #333333 !important;
+}
+
+/* Borders and Dividers */
+.ps-widget--sidebar, .ps-post--detail .ps-post__footer,
+.ps-product--detail .ps-product__block > h4,
+.ps-product--detail .ps-product__content .tab-list,
+.ps-cart-item, .ps-cart__total, .ps-table thead > tr > th,
+.ps-footer .ps-footer__content, .header__top, .header__actions > a,
+.ps-dropdown .dropdown-menu li a, .ps-dropdown .dropdown-menu,
+.sub-menu > li > a, .mega-menu, .mega-menu .mega-column {
+  border-color: #333333 !important;
+}
+
+/* Modal */
+.ps-modal {
+  background-color: rgba(0, 0, 0, 0.9) !important;
+}
+
+.ps-modal.default .ps-modal__content {
+  background-color: #0a0a0a !important;
+}
+
+/* Dropdown Menus */
+.ps-dropdown .dropdown-menu {
+  background-color: #0a0a0a !important;
+  border-color: #333333 !important;
+}
+
+.ps-dropdown .dropdown-menu li a {
+  color: #ffffff !important;
+  border-color: #333333 !important;
+}
+
+.ps-dropdown .dropdown-menu li a:hover {
+  background-color: #1a1a1a !important;
+  color: #ffa927 !important;
+}
+
+/* Fix for any remaining white elements */
+.ps-section .ps-section__title:before {
+  background-color: #333333 !important;
+}
+
+/* Fix for any remaining dark text */
+.ps-product--detail .ps-product__short-desc p,
+.ps-product--detail .ps-product__content p,
+.ps-post--detail .ps-post__content p,
+.ps-widget--sidebar p,
+.ps-block--contact p,
+.ps-form--contact .form-group label,
+.ps-form--product-review .form-group label,
+.ps-form--create-tags .form-group label,
+.ps-checkout .ps-checkout__billing .form-group label,
+.ps-cart-listing .ps-cart__table tbody > tr > td,
+.ps-cart-listing .ps-cart__actions .ps-cart__promotion p,
+.ps-cart-listing .ps-cart__actions .ps-cart__total h3,
+.ps-cart-listing .ps-cart__actions .ps-cart__total h3 span {
+  color: #ffffff !important;
+}
+
+/* Fix for any remaining white backgrounds */
+.ps-product--detail .ps-product__thumbnail .ps-product__preview .item,
+.ps-product--detail .ps-product__thumbnail .ps-product__image,
+.ps-product--detail .ps-product__video,
+.ps-product--detail .ps-product__content,
+.ps-product--detail .ps-product__block,
+.ps-product--detail .ps-product__style ul li a,
+.ps-product--detail .ps-product__size .bootstrap-select.ps-select,
+.ps-product--detail .ps-product__size .form-group,
+.ps-product--detail .ps-product__size input,
+.ps-product--detail .ps-product__content .tab-list,
+.ps-product--detail .ps-product__content .tab-list li a,
+.ps-product--detail .ps-product__review h4,
+.ps-product--detail .ps-product__tags .form-group,
+.ps-product--detail .ps-product__tags .form-group button,
+.ps-product--detail .ps-product__tags .form-group input,
+.ps-product--detail .ps-product__sharing,
+.ps-product--detail .ps-product__sharing a {
+  background-color: #000000 !important;
+}
+
+/* Fix for any remaining light borders */
+.ps-product--detail .ps-product__thumbnail .ps-product__preview .item,
+.ps-product--detail .ps-product__video,
+.ps-product--detail .ps-product__style ul li a,
+.ps-product--detail .ps-product__size input,
+.ps-product--detail .ps-product__tags .form-group input {
+  border-color: #333333 !important;
+}
+
+/* Fix for any remaining light text */
+.ps-product--detail .ps-product__title,
+.ps-product--detail .ps-product__price,
+.ps-product--detail .ps-product__block > h4,
+.ps-product--detail .ps-product__content .tab-list li a,
+.ps-product--detail .ps-product__review h4,
+.ps-product--detail .ps-product__tags .form-group label,
+.ps-product--detail .ps-product__sharing {
+  color: #ffffff !important;
+}

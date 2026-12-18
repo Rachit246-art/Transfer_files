@@ -1,0 +1,187 @@
+/* Custom styles for cart functionality */
+
+/* Size selector on product page */
+.size-selector {
+    display: flex;
+    align-items: center;
+  }
+  
+  .size-options {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  
+  .size-option {
+    margin-right: 15px;
+    cursor: pointer;
+  }
+  
+  .size-option input {
+    margin-right: 5px;
+  }
+  
+  /* Cart notification */
+  #cart-notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #4caf50;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    z-index: 1000;
+    display: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.3s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Add animation for cart notification */
+  @keyframes fadeInOut {
+    0% {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    15% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    85% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    100% {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+  }
+  
+  /* Cart quantity input styling */
+  .product-quantity input {
+    width: 60px;
+    text-align: center;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+  }
+  
+  /* Remove button styling */
+  .remove-product {
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .remove-product:hover {
+    transform: scale(1.2);
+  }
+  
+  /* Empty cart message */
+  .empty-cart-message {
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 18px;
+    color: #666;
+  }
+  
+  /* Style for cart icon in header to indicate it's clickable */
+  .cart {
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+  
+  .cart:hover .cart__icon {
+    transform: scale(1.1);
+  }
+  
+  .cart__icon {
+    transition: transform 0.3s ease;
+  }
+  
+  /* Add to cart button hover effect */
+  .product__cart {
+    transition: all 0.3s ease;
+  }
+  
+  .product__cart:hover {
+    background-color: #f8f8f8;
+  }
+  
+  .product__cart:hover i,
+  .product__cart:hover span {
+    color: #ff6b00 !important;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .product {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .product > div {
+      margin-bottom: 10px;
+      width: 100%;
+    }
+  
+    .product-details {
+      margin-bottom: 15px;
+    }
+  
+    .product-price,
+    .product-quantity,
+    .product-line-price {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+    }
+  
+    .product-price::before {
+      content: "Price:";
+      font-weight: bold;
+    }
+  
+    .product-quantity::before {
+      content: "Quantity:";
+      font-weight: bold;
+    }
+  
+    .product-line-price::before {
+      content: "Total:";
+      font-weight: bold;
+    }
+  
+    .product-removal {
+      text-align: right;
+    }
+  
+    /* Add a subtle highlight effect on hover for mobile */
+    .cart:hover,
+    .cart:active {
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 4px;
+    }
+  
+    .cart::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 1;
+    }
+  }
+  
